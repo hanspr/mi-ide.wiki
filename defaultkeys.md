@@ -16,7 +16,7 @@ Ctrl-A
 
 ### Function keys, and alternatives
 
-| Key       :| Description of function                  |
+| Key        | Description of function                  |
 |------------|------------------------------------------|
 | F1         | Open file                                |
 | F2         | Save                                     |
@@ -34,7 +34,7 @@ Ctrl-A
 
 ### Navigation
 
-| Key                      :| Description of function                              |
+| Key                       | Description of function                              |
 |---------------------------|------------------------------------------------------|
 | Arrows                    | Move the cursor around                               |
 | Shift+arrows              | Move and select text                                 |
@@ -53,7 +53,7 @@ Ctrl-A
 
 ### Tabs
 
-| Key   :| Description of function   |
+| Key    | Description of function   |
 |--------|---------------------------|
 | Alt-t  | Open a new tab            |
 | F7     | Previous tab              |
@@ -61,7 +61,7 @@ Ctrl-A
 
 ### Windows (Views)
 
-| Key     :| Description of function             |
+| Key      | Description of function             |
 |----------|-------------------------------------|
 | Alt-V    | Split current window vertically     |
 | Alt-H    | Split current window horizontally   |
@@ -70,7 +70,7 @@ Ctrl-A
 
 ### Find Operations
 
-| Key             :| Description of function                   |
+| Key              | Description of function                   |
 |------------------|-------------------------------------------|
 | Ctrl+F           | Find (open Search Dialog)                 |
 | Ctrl+R           | Replace (open Search / Replace Dialog)    |
@@ -79,7 +79,7 @@ Ctrl-A
 
 ### File Operations
 
-| Key   :| Description of function                                               |
+| Key    | Description of function                                               |
 |--------|-----------------------------------------------------------------------|
 | Ctrl+Q | Close All Windows, Tabs, and Exit (asks to save if a buffer is dirty) |
 | F1     | Open a file (prompts for filename)                                    |
@@ -89,7 +89,7 @@ Ctrl-A
 
 ### Text operations
 
-| Key                              :| Description of function                   |
+| Key                               | Description of function                   |
 |-----------------------------------|-------------------------------------------|
 | Shift+arrows                      | Move and select text                      |
 | AltShiftRightArrow                | Select word right                         |
@@ -113,7 +113,7 @@ Ctrl-A
 
 ### Multiple cursors
 
-| Key           :| Description of function                                               |
+| Key            | Description of function                                               |
 |----------------|-----------------------------------------------------------------------|
 | Alt-n          | Create new multiple cursor from selection                             |
 | Alt-,          | Remove latest multiple cursor                                         |
@@ -124,7 +124,7 @@ Ctrl-A
 
 ### Power user
 
-| Key   :| Description of function                                                   |
+| Key    | Description of function                                                   |
 |--------|---------------------------------------------------------------------------|
 | Ctrl+E | Open a command prompt for running commands                                |
 | Tab    | In command prompt, it will auto complete if available                     |
@@ -132,7 +132,7 @@ Ctrl-A
 
 ### Other
 
-| Key   :| Description of function                    |
+| Key    | Description of function                    |
 |--------|--------------------------------------------|
 | Alt-?  | Open help file                             |
 | Ctrl+H | Backspace                                  |
@@ -141,7 +141,7 @@ Ctrl-A
 
 ### Cloud Services
 
-| Key   :| Description of function                   |
+| Key    | Description of function                   |
 |--------|-------------------------------------------|
 | Alt-x  | Cut selected text to the cloud            |
 | Alt-c  | Copy selected text to the cloud           |
