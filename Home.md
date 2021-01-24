@@ -10,7 +10,6 @@ There are two sources of information in this Wiki to help you with mi-ide.
 - [Introduction video](https://youtu.be/grHzfIvC6_I) (22 minutes)
 - [Options](options)
 - [Default keys](defaultkeys)
-- [Cloud Copy/Paste](#cloud-copy-paste)
 
 If you are looking for customizations and plugin development information, refer to [mi-ide Resources Wiki pages](https://github.com/hanspr/mi-sources/wiki)
 
