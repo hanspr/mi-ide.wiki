@@ -13,6 +13,7 @@ There are two sources of information in this Wiki to help you with mi-ide.
 
 If you are looking for customizations and plugin development information, refer to [mi-ide Resources Wiki pages](https://github.com/hanspr/mi-sources/wiki)
 
+<<<<<<< HEAD
 ## Introduction
 
 ### Status line 
@@ -101,3 +102,10 @@ You leave the prompt by typing : `Esc` , `Ctrl Q`
 In the prompt you can navigate with the same Alt keys.
 
 Up and Down keys allow you to navigate the current commands that you have executed in the session.
+=======
+- **Internal Copy Paste between your editors running in different servers**, no more : shift click dragging
+    - Avoid the problem of copying extra characters, numbers from the ruler
+    - Copying partial text on very long lines. Or having to split them with new lines to be able to copy the hole line in one select.
+    - Multiple selects if the area to copy is across many rows
+    - Rebuild and reformat everything on the destination
+>>>>>>> 3b8fd5781827118db6e3631e0349571fb09afb4a
