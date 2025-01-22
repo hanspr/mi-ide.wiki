@@ -35,13 +35,6 @@ Here are the options that you can set:
 * `autoreload`: when `true`, will reload the editor without asking.
 
 
-* `autosave`: mi-ide will save the buffer every 8 seconds automatically. mi-ide
-   also will automatically save and quit when you exit without asking. Be
-   careful when using this feature, because you might accidentally save a file,
-   overwriting what was there before.
-
-	default value: `false`
-
 * `basename`: in the infobar, show only the basename of the file being edited
    rather than the full path.
 
@@ -141,28 +134,12 @@ Here are the options that you can set:
 
 	default value: `true`
 
-* `savecursor`: remember where the cursor was last time the file was opened and
-   put it there when you open the file again.
-
-	default value: `false`
-
-* `savehistory`: remember command history between closing and re-opening
-   mi-ide.
-
-    default value: `true`
-
-* `saveundo`: when this option is on, undo is saved even after you close a file
-   so if you close and reopen a file, you can keep undoing.
-
-	default value: `false`
-
 * `scrollmargin`: amount of lines you would like to see above and below the
    cursor.
 
 	default value: `3`
 
-* `smartindent`: It works only on languages that use braces to define blocks; "C" like languages. When you type the Tab key mi-ide will attempt to indent the line to the correct depth of
-   indentation. The functionality should be activated by languages that use braces for blocks of code. Like : C, C++, Java, PHP, Python, Perl, go, etc. **(local)**
+* `smartindent`: The default works only with languages that use braces for indentation. The functionality should be activated by languages that use braces for blocks of code. Like : C, C++, Java, PHP, Python, Perl, go, etc. **(local)**. You can expanded to non braced languages by editing the language settings. Check the `lua langage settings` file to see an example.
 
    default value: `false`
 
@@ -212,15 +189,9 @@ Here are the options that you can set:
 
 	default value: `false`
 
-* `termtitle`: defines whether or not your terminal's title will be set by mi-ide
-   when opened.
-
-	default value: `false`
-
-
 - - -
 
-**Listo of available colors and there names**
+**List of available colors and there names**
 
 You can use the name or the RGB number.
 
