@@ -18,7 +18,9 @@ Ctrl-A
 
 In this image you may find the default key bindings for the editor.
 
-![Key map](images/2019/09/key-map.png)
+![Key map](images/2019/09/layout-miide.png)
+
+![combo map](images/2019/09/combolayout.png)
 
 The motivation for this key map layout is to be able no navigate the editor and options, without leaving the central row of your keyboard and search for the arrow keys, home keys, etc.
 
@@ -34,7 +36,7 @@ Navigation with Alt key:
 * UIO: move the cursor, start of line, up, end of line
 * The same kays with the Shift added will perform text selection in the same directions of amount of cursor movement.
 
-## Navigation mode 
+## Navigation mode
 
 When you type Ctrl-N you enter into a mode where pressing the Alt key is no longer necessary to move the cursor around the editor.
 
