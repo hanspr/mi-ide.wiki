@@ -34,13 +34,21 @@ Navigation with Alt key:
 
 * JKL: move the cursor, left, down, right.
 * UIO: move the cursor, start of line, up, end of line
-* The same kays with the Shift added will perform text selection in the same directions of amount of cursor movement.
+* The same keys with the Shift added will perform text selection in the same directions of amount of cursor movement.
 
 ## Navigation mode
 
-When you type Ctrl-N you enter into a mode where pressing the Alt key is no longer necessary to move the cursor around the editor.
+When you type Ctrl-K N you enter into a mode where pressing the Alt key is no longer necessary to move the cursor around the editor.
 
 Using shift, and control keys, will work as documented on the key map. This mode is very useful when your are moving code around, and copy pasting.
+
+## Pointer mode
+
+When you type Ctrl-K p you activate the mouse capture of the terminal.
+
+This will allow you to access the bottom statusline actions or the top left menu.
+
+The menu offers sistema wide configurations, and the status line actions buffer configurations.
 
 ## Control Keys
 
@@ -50,15 +58,21 @@ They are used for actions like, save, open, search, find, goto line, move betwee
 
 |Key combination|Action|
 |----|----|
-|`Ctrl Shift /`|will comment the line or the full selection|
-|`Alt g`|Will search in your current file, and the files in the current path up to 1 level dow, for a function declaration based on the word under the cursor. If found will open the file on a new Split view on the right|
-|`Ctrl H`|Hint, will perform the same search for the function, but will only open a small helper window at the botton so you can see the declaration. Is used for reference|
+|`Ctrl-Shift-/`|multi comment the line or the full selection|
+|`Ctrl-K <key>`|Enables second key for final command (vscode like)|
+|`Ctrl-K g`|Will search for a function declaration named under the cursor in your current file, and the files in the current path up to 1 level dow, for a function declaration based on the word under the cursor. If found will open the file on a new Split view on the right|
+|`Ctrl-K h`|Hint, will perform the same search for the function, but will only open a small helper window at the botton so you can see the declaration. Is used for reference|
+|`Ctrl-K n`|Navigation mode|
+|`Ctrl-K p`|Pointer (Mouse) mode|
 |`Alt n`|Add a new cursor based on the current selection|
 |`Alt ,`|Remove the last cursor selected|
 |`Alt .`|Remove all cursors|
 |`Alt ;`|Skip next posible cursor selection|
 |`Alt :`|Split vertical|
 |`Alt _`|Split horizontal|
+|`Alt-Shift-S`|trigger snippet based on the word on the left|
+|`Alt-Shift-W`|jump the the next snippet edit position|
+|`Alt-Shift-A`|accept snippet completion|
 
 ## Results of my personal experience with this setup
 
@@ -68,5 +82,4 @@ I liked it so much, that I began rebindign all my environment.
 * vscode
 * tiddlywiki
 
-And I have reduced the use of the mouse to almost nothing.
-
+And I have reduced the use of the mouse a lot.
