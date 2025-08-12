@@ -18,7 +18,7 @@ Ctrl-A
 
 In this image you may find the default key bindings for the editor.
 
-![Key map](images/2019/09/layout-miide.png)
+![Key map](images/2019/09/key-map.png)
 
 ![combo map](images/2019/09/combolayout.png)
 
@@ -38,7 +38,7 @@ Navigation with Alt key:
 
 ## Navigation mode
 
-When you type Ctrl-K N you enter into a mode where pressing the Alt key is no longer necessary to move the cursor around the editor.
+When you type Ctrl-N you enter into a mode where pressing the Alt key is no longer necessary to move the cursor around the editor.
 
 Using shift, and control keys, will work as documented on the key map. This mode is very useful when your are moving code around, and copy pasting.
 
