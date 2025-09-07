@@ -18,7 +18,7 @@ Ctrl-A
 
 In this image you may find the default key bindings for the editor.
 
-![Key map](images/2019/09/key-map.png)
+![Key map](images/2019/09/layout.png)
 
 ![combo map](images/2019/09/combolayout.png)
 
