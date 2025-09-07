@@ -34,7 +34,7 @@ Navigation with Alt key:
 
 * JKL: move the cursor, left, down, right.
 * UIO: move the cursor, start of line, up, end of line
-* The same keys with the Shift added will perform text selection in the same directions of amount of cursor movement.
+* The same keys with the Shift added will perform text selection in the same directions and amount of cursor movement.
 
 ## Navigation mode
 
@@ -56,32 +56,33 @@ They are used for actions like, save, open, search, find, goto line, move betwee
 
 ## Amenities
 
-|Key combination|Action|
-|----|----|
-|`Alt-j`|Left|
-|`Alt-k`|Down|
-|`Alt-l`|Right|
-|`Alt-i`|Up|
-|`Alt-u`|Start of line|
-|`Alt-o`|End of line|
-|`Alt-y`|Page Up|
-|`Alt-h`|Page Down|
-|`Ctrl-u`|Delete char under cursor|
-|`Ctrl-Shift-/`|multi comment the line or the full selection|
-|`Ctrl-K <key>`|Enables second key for final command (vscode like)|
-|`Ctrl-K g`|Will search for a function declaration named under the cursor in your current file, and the files in the current path up to 1 level dow, for a function declaration based on the word under the cursor. If found will open the file on a new Split view on the right|
-|`Ctrl-K h`|Hint, will perform the same search for the function, but will only open a small helper window at the botton so you can see the declaration. Is used for reference|
-|`Ctrl-K p`|Pointer (Mouse) mode|
-|`Ctrl-n`|Navigation mode|
-|`Alt n`|Add a new cursor based on the current selection|
-|`Alt ,`|Remove the last cursor selected|
-|`Alt .`|Remove all cursors|
-|`Alt ;`|Skip next posible cursor selection|
-|`Alt :`|Split vertical|
-|`Alt _`|Split horizontal|
-|`Alt-Shift-S`|trigger snippet based on the word on the left|
-|`Alt-Shift-W`|jump the the next snippet edit position|
-|`Alt-Shift-A`|accept snippet completion|
+|Key combination |Action                                                                                                                                                                                                                                                               |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`Alt-j`         |Left                                                                                                                                                                                                                                                                 |
+|`Alt-k`         |Down                                                                                                                                                                                                                                                                 |
+|`Alt-l`         |Right                                                                                                                                                                                                                                                                |
+|`Alt-i`         |Up                                                                                                                                                                                                                                                                   |
+|`Alt-u`         |Start of line                                                                                                                                                                                                                                                        |
+|`Alt-o`         |End of line                                                                                                                                                                                                                                                          |
+|`Alt-y`         |Page Up                                                                                                                                                                                                                                                              |
+|`Alt-h`         |Page Down                                                                                                                                                                                                                                                            |
+|`Ctrl-u`        |Delete char under cursor                                                                                                                                                                                                                                             |
+|`Ctrl-/`        |multi comment the line or the full selection                                                                                                                                                                                                                         |
+|`Ctrl-K g`      |Will search for a function declaration named under the cursor in your current file, and the files in the current path up to 1 level dow, for a function declaration based on the word under the cursor. If found will open the file on a new Split view on the right |
+|`Ctrl-K h`      |Hint, will perform the same search for the function, but will only open a small helper window at the botton so you can see the declaration. Is used for reference                                                                                                    |
+|`Ctrl-K p`      |Pointer (Mouse) mode                                                                                                                                                                                                                                                 |
+|`Ctrl-n`        |Navigation mode                                                                                                                                                                                                                                                      |
+|`Alt-n`         |Add a new cursor based on the current selection                                                                                                                                                                                                                      |
+|`Alt-,`         |Remove the last cursor selected                                                                                                                                                                                                                                      |
+|`Alt-.`         |Remove all cursors                                                                                                                                                                                                                                                   |
+|`Alt-;`         |Skip next posible cursor selection                                                                                                                                                                                                                                   |
+|`Ctrl-K <key>`  |Enables second key for final command (vscode like)                                                                                                                                                                                                                   |
+|`Ctrl-k ⏽`      |Split vertical                                                                                                                                                                                                                                                       |
+|`Ctrl-k _`      |Split horizontal                                                                                                                                                                                                                                                     |
+|`Alt-Shift-S`   |trigger snippet based on the word on the left                                                                                                                                                                                                                        |
+|`Alt-Shift-W`   |jump the the next snippet edit position                                                                                                                                                                                                                              |
+|`Alt-Shift-A`   |accept snippet completion                                                                                                                                                                                                                                            |
+|`Alt-Shift-D`   |cancel snippet completion and delete                                                                                                                                                                                                                                 |
 
 ## Results of my personal experience with this setup
 
@@ -92,4 +93,5 @@ I liked it so much, that I began rebindign all my environment.
 * tiddlywiki
 * thunderbird
 
-And I have reduced the use of the mouse a lot.
+And I have reduced the use of the mouse and moving my hand of the center row completly.
+
