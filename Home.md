@@ -69,7 +69,7 @@ The commands are:
 * __git__: group
     * __diff__ : will execute git diff -w on the current path and show you the result on a new readonly tab.
     * __status__: will execute git status and show you the results on the bottom of your current opened document.
-* __gemini__ : access google gemini api 
+* __gemini__ : access google gemini api (you must have env variable : GEMENI_API_KEY set to have access and functionality available)
     * __ask__ : ask a general question
     * __selection__ : ask a question and add the selected text from the buffer to complement the information requested. It can be used to ask meaning of the selected code for example.
     * __buffer__ : ask a question and add complete buffer text to complement the request. Ic can be used to ask an analysis of the complete buffer.
