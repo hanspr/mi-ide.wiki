@@ -20,6 +20,8 @@ In this image you may find the default key bindings for the editor.
 
 ![Key map](images/2019/09/layout.png)
 
+__Ctl-K <key>__
+
 ![combo map](images/2019/09/combolayout.png)
 
 The motivation for this key map layout is to be able no navigate the editor and options, without leaving the central row of your keyboard and search for the arrow keys, home keys, etc.
